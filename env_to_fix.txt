@@ -1,0 +1,23 @@
+# Environment variables declared in this file are NOT automatically loaded by Prisma.
+# Please add `import "dotenv/config";` to your `prisma.config.ts` file, or use the Prisma CLI with Bun
+# to load environment variables from .env files: https://pris.ly/prisma-config-env-vars.
+
+# Prisma supports the native connection string format for PostgreSQL, MySQL, SQLite, SQL Server, MongoDB and CockroachDB.
+# See the documentation for all the connection string options: https://pris.ly/d/connection-strings
+
+DATABASE_URL="mysql://johndoe:randompassword@localhost:3306/mydb"
+
+PORT=4000
+MAIL_HOST=smtp.gmail.com
+MAIL_PORT=587
+MAIL_USER=jayjenaa5@gmail.com
+MAIL_PASS="xlbibmqdvivmtuoj"
+MAIL_FROM="Support Facturo"
+
+ type: 'mysql',
+        host: '51.178.50.63', 
+  port: 3306,
+  username: 'hipsteruser',
+  password: 'MotDePasseFort',
+  database: 'hipsterdb',
+
